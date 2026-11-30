@@ -7,7 +7,15 @@ build/
 
 # Variáveis de ambiente
 .env
+e2e/.env
 
 # Logs e Cache
 *.log
 .DS_Store
+
+# Playwright
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
