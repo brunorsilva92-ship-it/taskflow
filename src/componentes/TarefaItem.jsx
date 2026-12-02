@@ -50,6 +50,7 @@ function TarefaItem({
             className={styles.btnMover}
             onClick={() => onMover(colunaAnterior)}
             title="Mover para coluna anterior"
+            aria-label="Mover para coluna anterior"
           >
             ←
           </button>
@@ -60,12 +61,18 @@ function TarefaItem({
             className={styles.btnMover}
             onClick={() => onMover(colunaProxima)}
             title="Mover para próxima coluna"
+            aria-label="Mover para próxima coluna"
           >
             →
           </button>
         )}
 
-        <button className={styles.btnDeletar} onClick={onDeletar}>
+        <button 
+          className={styles.btnDeletar}
+          onClick={onDeletar}
+          title="Excluir tarefa"
+          aria-label="Excluir tarefa"
+        >
           X
         </button>
       </div>

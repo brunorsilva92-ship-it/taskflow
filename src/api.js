@@ -35,9 +35,11 @@ export function mensagensDeErro(erro) {
     return ['Não foi possível conectar à API.'];
   }
 
+  if (typeof dados === 'string') return [dados];
+
   if (dados.detalhes) return dados.detalhes;
 
-  return [dados.mensagem];
-};
+  return [dados.mensagem || 'Ocorreu um erro. Tente novamente.'];
+}
 
 export default api;

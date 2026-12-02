@@ -47,7 +47,7 @@ describe('ListaTarefas', () => {
       <ListaTarefas tarefas={tarefasExemplo()} onDeletar={onDeletar} />
     );
  
-    const botoesX = screen.getAllByRole('button', { name: 'X' });
+    const botoesX = screen.getAllByRole('button', { name: 'Excluir tarefa' });
     await user.click(botoesX[1]);
  
     expect(onDeletar).toHaveBeenCalledWith(2);

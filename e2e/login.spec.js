@@ -4,7 +4,7 @@ test.describe('Login', () => {
   test('com e-mail e senha certos, abre o Kanban', async ({ page }) => {
     await page.goto('/login');
 
-    await page.getByPlaceholder('Email').fill(process.env.E2E_EMAIL);
+    await page.getByPlaceholder('E-mail').fill(process.env.E2E_EMAIL);
     await page.getByPlaceholder('Senha').fill(process.env.E2E_SENHA);
     await page.getByRole('button', { name: 'Entrar' }).click();
 
@@ -15,7 +15,7 @@ test.describe('Login', () => {
   test('com a senha errada, continua no login e mostra o erro', async ({ page }) => {
     await page.goto('/login');
 
-    await page.getByPlaceholder('Email').fill(process.env.E2E_EMAIL);
+    await page.getByPlaceholder('E-mail').fill(process.env.E2E_EMAIL);
     await page.getByPlaceholder('Senha').fill('senha-errada');
     await page.getByRole('button', { name: 'Entrar' }).click();
 
@@ -28,5 +28,4 @@ test.describe('Login', () => {
 
     await expect(page).toHaveURL('/login');
   });
-  
 });

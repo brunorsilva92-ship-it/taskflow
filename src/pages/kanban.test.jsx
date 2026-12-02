@@ -110,7 +110,7 @@ describe('Kanban', () => {
     desenharKanban();
 
     await screen.findByText('Modelar o banco');
-    const botoesDeletar = screen.getAllByRole('button', { name: 'X' });
+    const botoesDeletar = screen.getAllByRole('button', { name: 'Excluir tarefa' });
     await user.click(botoesDeletar[0]);
 
     expect(api.delete).toHaveBeenCalledWith('/tarefas/1');
